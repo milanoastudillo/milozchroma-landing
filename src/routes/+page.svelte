@@ -1,10 +1,13 @@
 <script lang="ts">
 	import Navbar from '#lib/components/Navbar.svelte';
 	import Hero from '#lib/components/Hero.svelte';
-	import Services from '#lib/components/Services.svelte';
+	import About from '#lib/components/About.svelte';
+	import BookingPolicies from '#lib/components/BookingPolicies.svelte';
+	import BeforeAppointment from '#lib/components/BeforeAppointment.svelte';
 	import Gallery from '#lib/components/Gallery.svelte';
-	import Testimonials from '#lib/components/Testimonials.svelte';
+	import Services from '#lib/components/Services.svelte';
 	import Booking from '#lib/components/Booking.svelte';
+	import TagUs from '#lib/components/TagUs.svelte';
 	import Footer from '#lib/components/Footer.svelte';
 </script>
 
@@ -19,9 +22,12 @@
 <Navbar />
 <main>
 	<Hero />
-	<Services />
+	<About />
+	<BookingPolicies />
+	<BeforeAppointment />
 	<Gallery />
-	<Testimonials />
+	<Services />
 	<Booking />
+	<TagUs />
 </main>
 <Footer />

@@ -1,2 +1,15 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
+
+body {
+	@apply bg-stone-100 text-stone-900;
+}
+
+.font-display-italic {
+	font-family: 'Playfair Display', serif;
+	font-style: italic;
+}
+
+.font-script {
+	font-family: 'Dancing Script', cursive;
+}

@@ -1,21 +1,36 @@
 <script lang="ts">
+	import PhotoBlock from './PhotoBlock.svelte';
+
 	const year = new Date().getFullYear();
+
+	const socials = [
+		{ label: 'IG', href: '#' },
+		{ label: 'FB', href: '#' },
+		{ label: 'TT', href: '#' },
+		{ label: 'PT', href: '#' }
+	];
 </script>
 
-<footer class="border-t border-white/10 bg-neutral-950 px-6 py-12">
-	<div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 text-center sm:flex-row sm:text-left">
-		<div>
-			<p class="text-lg font-semibold text-white">
-				Miloz<span class="bg-gradient-to-r from-fuchsia-400 via-amber-300 to-sky-400 bg-clip-text text-transparent">Chroma</span>
-			</p>
-			<p class="mt-1 text-sm text-neutral-500">© {year} MilozChroma Hair Studio. All rights reserved.</p>
+<footer class="bg-stone-100 px-6 pt-12 pb-10 text-center">
+	<div class="mx-auto flex max-w-sm flex-col items-center gap-6">
+		<PhotoBlock tone="stone" class="aspect-[3/4] w-28 rounded-sm" />
+
+		<h2 class="text-2xl leading-tight font-bold tracking-tight text-stone-950">
+			LETS<br />STAY<br />CONNECTED
+		</h2>
+
+		<div class="flex gap-4">
+			{#each socials as social (social.label)}
+				<a
+					href={social.href}
+					class="flex h-9 w-9 items-center justify-center rounded-full border border-stone-400 text-[10px] font-semibold tracking-wide text-stone-700 transition hover:border-stone-900 hover:text-stone-900"
+				>
+					{social.label}
+				</a>
+			{/each}
 		</div>
 
-		<div class="flex gap-6 text-sm text-neutral-400">
-			<a href="#services" class="hover:text-white">Services</a>
-			<a href="#gallery" class="hover:text-white">Gallery</a>
-			<a href="#testimonials" class="hover:text-white">Reviews</a>
-			<a href="#booking" class="hover:text-white">Book Now</a>
-		</div>
+		<p class="text-xs tracking-[0.2em] text-stone-500 uppercase">@milozchroma</p>
+		<p class="text-xs text-stone-400">© {year} MilozChroma Hair Studio</p>
 	</div>
 </footer>

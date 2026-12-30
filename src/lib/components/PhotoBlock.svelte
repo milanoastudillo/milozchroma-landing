@@ -1,0 +1,19 @@
+<script lang="ts">
+	let {
+		class: className = '',
+		tone = 'sand'
+	}: {
+		class?: string;
+		tone?: 'sand' | 'clay' | 'stone' | 'charcoal' | 'blush';
+	} = $props();
+
+	const tones: Record<string, string> = {
+		sand: 'from-[#ddd2c1] to-[#b7a68c]',
+		clay: 'from-[#cbab8d] to-[#8d6a52]',
+		stone: 'from-[#d2ccc0] to-[#a29a8a]',
+		charcoal: 'from-[#514b43] to-[#211e1a]',
+		blush: 'from-[#e5d2c4] to-[#c3a28e]'
+	};
+</script>
+
+<div class={`bg-gradient-to-br ${tones[tone]} ${className}`}></div>
