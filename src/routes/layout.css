@@ -1,6 +1,10 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
+@theme {
+	--color-stone-100: #f4ecdc;
+}
+
 body {
 	@apply bg-stone-100 text-stone-900;
 }
