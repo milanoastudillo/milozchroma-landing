@@ -1,5 +1,6 @@
 <script lang="ts">
 	import PhotoBlock from './PhotoBlock.svelte';
+	import longLayers from '#lib/assets/photos/IMG_9147.jpg';
 </script>
 
 <section class="bg-stone-100 px-6 py-16">
@@ -18,6 +19,11 @@
 			<h3 class="-mt-2 text-6xl font-bold tracking-tight text-stone-950 sm:text-7xl">ABOUT</h3>
 		</div>
 
-		<PhotoBlock tone="charcoal" class="aspect-[3/4] w-full rounded-sm md:mt-16" />
+		<PhotoBlock
+			tone="charcoal"
+			src={longLayers}
+			alt="Long layered hair, finished style"
+			class="aspect-[3/4] w-full rounded-sm md:mt-16"
+		/>
 	</div>
 </section>

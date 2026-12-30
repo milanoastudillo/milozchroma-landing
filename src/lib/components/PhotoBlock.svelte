@@ -1,10 +1,14 @@
 <script lang="ts">
 	let {
 		class: className = '',
-		tone = 'sand'
+		tone = 'sand',
+		src = '',
+		alt = ''
 	}: {
 		class?: string;
 		tone?: 'sand' | 'clay' | 'stone' | 'charcoal' | 'blush';
+		src?: string;
+		alt?: string;
 	} = $props();
 
 	const tones: Record<string, string> = {
@@ -16,4 +20,10 @@
 	};
 </script>
 
-<div class={`bg-gradient-to-br ${tones[tone]} ${className}`}></div>
+<div class={`bg-gradient-to-br ${tones[tone]} ${className}`}>
+	{#if src}
+		<div class="h-full w-full p-[9%]">
+			<img {src} {alt} class="h-full w-full rounded-sm object-cover" loading="lazy" />
+		</div>
+	{/if}
+</div>
