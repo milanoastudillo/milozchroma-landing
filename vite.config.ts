@@ -1,5 +1,5 @@
 import tailwindcss from '@tailwindcss/vite';
-import adapter from '@sveltejs/adapter-auto';
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 
@@ -13,10 +13,14 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 
-			// adapter-auto only supports some environments, see https://svelte.dev/docs/kit/adapter-auto for a list.
-			// If your environment is not supported, or you settled on a specific environment, switch out the adapter.
-			// See https://svelte.dev/docs/kit/adapters for more information about adapters.
-			adapter: adapter()
+			// Prerenders the whole site to static files so it can be hosted on GitHub Pages.
+			adapter: adapter(),
+
+			// GitHub Pages serves project sites from /<repo-name>, so the base path must match
+			// the repo name in production. Set BASE_PATH in the deploy workflow; empty locally.
+			paths: {
+				base: (process.env.BASE_PATH as `/${string}` | undefined) ?? ''
+			}
 		})
 	]
 });
