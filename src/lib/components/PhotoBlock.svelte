@@ -20,10 +20,8 @@
 	};
 </script>
 
-<div class={`rounded-[5px] bg-gradient-to-br ${tones[tone]} ${className}`}>
+<div class={`bg-gradient-to-br ${tones[tone]} ${className}`}>
 	{#if src}
-		<div class="h-full w-full p-[12px]">
-			<img {src} {alt} class="h-full w-full rounded-[5px] object-cover" loading="lazy" />
-		</div>
+		<img {src} {alt} class="h-full w-full object-cover" loading="lazy" />
 	{/if}
 </div>

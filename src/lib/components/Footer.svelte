@@ -13,7 +13,7 @@
 
 <footer class="bg-stone-100 px-6 pt-12 pb-10 text-center">
 	<div class="mx-auto flex max-w-sm flex-col items-center gap-6">
-		<PhotoBlock tone="stone" class="aspect-[3/4] w-28 rounded-sm" />
+		<PhotoBlock tone="stone" class="aspect-[3/4] w-28" />
 
 		<h2 class="text-2xl leading-tight font-bold tracking-tight text-stone-950">
 			LETS<br />STAY<br />CONNECTED

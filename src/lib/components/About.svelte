@@ -23,7 +23,7 @@
 			tone="charcoal"
 			src={longLayers}
 			alt="Long layered hair, finished style"
-			class="aspect-[3/4] w-full rounded-sm md:mt-16"
+			class="aspect-[3/4] w-full md:mt-16"
 		/>
 	</div>
 </section>

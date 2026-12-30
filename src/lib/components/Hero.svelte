@@ -5,7 +5,7 @@
 </script>
 
 <section id="top" class="bg-stone-100 px-4 pb-4">
-	<div class="mx-auto grid max-w-5xl grid-cols-5 gap-3">
+	<div class="mx-auto grid max-w-5xl grid-cols-5 gap-0">
 		<PhotoBlock
 			tone="clay"
 			src={greenColor}
