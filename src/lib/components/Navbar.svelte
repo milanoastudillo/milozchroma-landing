@@ -10,8 +10,8 @@
 </script>
 
 <header class="bg-stone-100 px-6 pt-10 pb-6 text-center">
-	<a href="#top" class="inline-block font-logo text-lg text-stone-900">
-		<span class="italic">Studio</span><span class="font-bold">MILANO</span>
+	<a href="#top" class="inline-block font-logo text-3xl text-stone-900">
+		<span class="italic">Studio</span><span>MILANO</span>
 	</a>
 
 	<nav class="mt-5 hidden justify-center gap-8 text-xs tracking-[0.2em] text-stone-600 uppercase sm:flex">
