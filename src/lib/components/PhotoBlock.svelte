@@ -1,11 +1,13 @@
 <script lang="ts">
 	let {
 		class: className = '',
+		imgClass = '',
 		tone = 'sand',
 		src = '',
 		alt = ''
 	}: {
 		class?: string;
+		imgClass?: string;
 		tone?: 'sand' | 'clay' | 'stone' | 'charcoal' | 'blush';
 		src?: string;
 		alt?: string;
@@ -22,6 +24,6 @@
 
 <div class={`bg-gradient-to-br ${tones[tone]} ${className}`}>
 	{#if src}
-		<img {src} {alt} class="h-full w-full object-cover" loading="lazy" />
+		<img {src} {alt} class={`h-full w-full object-cover ${imgClass}`} loading="lazy" />
 	{/if}
 </div>

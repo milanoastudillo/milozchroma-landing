@@ -3,7 +3,6 @@
 
 	const links = [
 		{ href: '#policies', label: 'Policies' },
-		{ href: '#gallery', label: 'Gallery' },
 		{ href: '#services', label: 'Services' },
 		{ href: '#booking', label: 'Book Now' }
 	];
