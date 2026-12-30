@@ -30,7 +30,7 @@
 			{/each}
 		</div>
 
-		<p class="text-xs tracking-[0.2em] text-stone-500 uppercase">@milozchroma</p>
-		<p class="text-xs text-stone-400">© {year} MilozChroma Hair Studio</p>
+		<p class="text-xs tracking-[0.2em] text-stone-500 uppercase">@studiomilano</p>
+		<p class="text-xs text-stone-400">© {year} StudioMILANO</p>
 	</div>
 </footer>

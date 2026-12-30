@@ -12,10 +12,10 @@
 </script>
 
 <svelte:head>
-	<title>MilozChroma Hair Studio — Color & Style</title>
+	<title>StudioMILANO — Color & Style</title>
 	<meta
 		name="description"
-		content="MilozChroma is a hair color and styling studio specializing in custom balayage, vivids, cuts, and bridal styling."
+		content="StudioMILANO is a hair color and styling studio specializing in custom balayage, vivids, cuts, and bridal styling."
 	/>
 </svelte:head>
 
