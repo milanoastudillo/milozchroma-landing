@@ -21,9 +21,9 @@
 <main>
 	<Carousel />
 	<About />
-	<BookingPolicies />
-	<BeforeAppointment />
 	<Services />
+	<BeforeAppointment />
+	<BookingPolicies />
 	<Booking />
 </main>
 <Footer />

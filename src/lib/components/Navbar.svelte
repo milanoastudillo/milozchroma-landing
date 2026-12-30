@@ -2,9 +2,9 @@
 	let open = $state(false);
 
 	const links = [
-		{ href: '#policies', label: 'Policies' },
 		{ href: '#services', label: 'Services' },
-		{ href: '#booking', label: 'Book Now' }
+		{ href: '#policies', label: 'Policies' },
+		{ href: '#booking', label: 'Contact Us' }
 	];
 </script>
 
