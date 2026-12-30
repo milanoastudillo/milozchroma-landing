@@ -11,8 +11,7 @@
 
 <header class="bg-stone-100 px-6 pt-10 pb-6 text-center">
 	<a href="#top" class="inline-block">
-		<span class="font-display-italic text-lg text-stone-900">Miloz</span>
-		<span class="text-lg font-semibold tracking-[0.25em] text-stone-900">CHROMA</span>
+		<span class="text-lg font-semibold tracking-[0.25em] text-stone-900">MilozChroma</span>
 	</a>
 
 	<nav class="mt-5 hidden justify-center gap-8 text-xs tracking-[0.2em] text-stone-600 uppercase sm:flex">
