@@ -22,7 +22,7 @@
 
 <div class={`rounded-[5px] bg-gradient-to-br ${tones[tone]} ${className}`}>
 	{#if src}
-		<div class="h-full w-full p-[6px]">
+		<div class="h-full w-full p-[12px]">
 			<img {src} {alt} class="h-full w-full rounded-[5px] object-cover" loading="lazy" />
 		</div>
 	{/if}
