@@ -2,7 +2,7 @@
 @plugin '@tailwindcss/typography';
 
 @theme {
-	--color-stone-100: #f0e2bf;
+	--color-stone-100: #f2e6c9;
 }
 
 body {
