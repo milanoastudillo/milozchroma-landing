@@ -2,7 +2,7 @@
 	const prep = [
 		{
 			title: 'Come As You Are',
-			body: 'Arrive with clean, product-free hair so your stylist can see your natural texture and color.'
+			body: 'Arrive with clean hair so your stylist can see your natural texture and color.'
 		},
 		{
 			title: 'Bring Inspiration',
